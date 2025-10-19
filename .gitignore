@@ -1,0 +1,49 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+bin/
+*.test
+*.out
+
+# Go workspace file
+go.work
+
+# Dependency directories
+vendor/
+
+# Build output
+dist/
+build/
+
+# IDE specific files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Test coverage
+*.coverage
+coverage.txt
+coverage.html
+
+# Solana keypairs (IMPORTANT: Never commit private keys!)
+*.json
+!go.mod
+!go.sum
+
+# Temporary files
+*.tmp
+*.log
+/tmp/
+
+# Environment files
+.env
+.env.local
